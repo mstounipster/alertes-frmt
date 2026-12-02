@@ -1,5 +1,5 @@
 {
- "derniere_lecture_ok": "2026-12-01",
+ "derniere_lecture_ok": "2026-12-02",
  "echecs": 0,
  "tournois": {
   "TOURNOI ASTL GRADE 4|ASTL|30-12-2026": {
@@ -149,7 +149,7 @@
   "TOURNOI TSCM +35 +45 ANS|TSCM|19-12-2026": {
    "club": "TSCM",
    "debut": "19-12-2026",
-   "fin": "25-12-2026",
+   "fin": "27-12-2026",
    "inscr_avant": "14-12-2026",
    "nom": "TOURNOI TSCM +35 +45 ANS",
    "ville": "MARRAKECH"
@@ -181,7 +181,7 @@
   "TOURNOI TSCM GRADE 3|TSCM|19-12-2026": {
    "club": "TSCM",
    "debut": "19-12-2026",
-   "fin": "25-12-2026",
+   "fin": "27-12-2026",
    "inscr_avant": "14-12-2026",
    "nom": "TOURNOI TSCM GRADE 3",
    "ville": "MARRAKECH"
