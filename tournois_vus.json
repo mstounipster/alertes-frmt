@@ -1,5 +1,5 @@
 {
- "derniere_lecture_ok": "2026-12-04",
+ "derniere_lecture_ok": "2026-12-05",
  "echecs": 0,
  "tournois": {
   "TOURNOI ASTL GRADE 4|ASTL|30-12-2026": {
@@ -25,6 +25,14 @@
    "inscr_avant": "16-11-2026",
    "nom": "TOURNOI DOUBLE COBM GRADE 4",
    "ville": "BENI MELLAL"
+  },
+  "TOURNOI DOUBLE FRMT 11-14 ANS|RIAD|19-12-2026": {
+   "club": "RIAD",
+   "debut": "19-12-2026",
+   "fin": "20-12-2026",
+   "inscr_avant": "14-12-2026",
+   "nom": "TOURNOI DOUBLE FRMT 11-14 ANS",
+   "ville": "RABAT"
   },
   "TOURNOI DOUBLE FRMT 11-14 ANS|TCF|19-12-2026": {
    "club": "TCF",
