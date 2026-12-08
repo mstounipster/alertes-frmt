@@ -1,5 +1,5 @@
 {
- "derniere_lecture_ok": "2026-12-07",
+ "derniere_lecture_ok": "2026-12-08",
  "echecs": 0,
  "tournois": {
   "TOURNOI ASTL GRADE 4|ASTL|30-12-2026": {
@@ -201,6 +201,14 @@
    "inscr_avant": "30-11-2026",
    "nom": "TOURNOI USATT GRADE 4",
    "ville": "TIZNIT"
+  },
+  "TOURNOI WIFAQ 10-14 ANS|WIFAQ|09-01-2027": {
+   "club": "WIFAQ",
+   "debut": "09-01-2027",
+   "fin": "24-01-2027",
+   "inscr_avant": "04-01-2027",
+   "nom": "TOURNOI WIFAQ 10-14 ANS",
+   "ville": "RABAT"
   }
  },
  "version": 3
