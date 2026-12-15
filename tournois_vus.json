@@ -1,11 +1,11 @@
 {
- "derniere_lecture_ok": "2026-12-14",
+ "derniere_lecture_ok": "2026-12-15",
  "echecs": 0,
  "tournois": {
   "TOURNOI ASTL GRADE 4|ASTL|30-12-2026": {
    "club": "ASTL",
    "debut": "30-12-2026",
-   "fin": "03-01-2076",
+   "fin": "03-01-2027",
    "inscr_avant": "25-12-2026",
    "nom": "TOURNOI ASTL GRADE 4",
    "ville": "LAAYOUNE"
@@ -25,6 +25,14 @@
    "inscr_avant": "16-11-2026",
    "nom": "TOURNOI DOUBLE COBM GRADE 4",
    "ville": "BENI MELLAL"
+  },
+  "TOURNOI DOUBLE FRMT 11-14 ANS (reporté)|RIAD|30-01-2027": {
+   "club": "RIAD",
+   "debut": "30-01-2027",
+   "fin": "31-01-2027",
+   "inscr_avant": "25-01-2027",
+   "nom": "TOURNOI DOUBLE FRMT 11-14 ANS (reporté)",
+   "ville": "RABAT"
   },
   "TOURNOI DOUBLE FRMT 11-14 ANS|RIAD|19-12-2026": {
    "club": "RIAD",
@@ -73,6 +81,14 @@
    "inscr_avant": "23-11-2026",
    "nom": "TOURNOI DOUBLE OCK GRADE 4",
    "ville": "KHOURIBGA"
+  },
+  "TOURNOI DOUBLE RTCMA GRADE 2, 3|RTCMA|09-01-2027": {
+   "club": "RTCMA",
+   "debut": "09-01-2027",
+   "fin": "31-01-2027",
+   "inscr_avant": "04-01-2027",
+   "nom": "TOURNOI DOUBLE RTCMA GRADE 2, 3",
+   "ville": "MARRAKECH"
   },
   "TOURNOI DOUBLE TCR GRADE 3|TCR|31-10-2026": {
    "club": "TCR",
@@ -129,6 +145,22 @@
    "inscr_avant": "23-11-2026",
    "nom": "TOURNOI OCK GRADE 4",
    "ville": "KHOURIBGA"
+  },
+  "TOURNOI RTCMA +35 +45 ANS|RTCMA|09-01-2027": {
+   "club": "RTCMA",
+   "debut": "09-01-2027",
+   "fin": "31-01-2027",
+   "inscr_avant": "04-01-2027",
+   "nom": "TOURNOI RTCMA +35 +45 ANS",
+   "ville": "MARRAKECH"
+  },
+  "TOURNOI RTCMA GRADE 1,2,3|RTCMA|09-01-2027": {
+   "club": "RTCMA",
+   "debut": "09-01-2027",
+   "fin": "31-01-2027",
+   "inscr_avant": "04-01-2027",
+   "nom": "TOURNOI RTCMA GRADE 1,2,3",
+   "ville": "MARRAKECH"
   },
   "TOURNOI RTCMO 10-12 ANS|RTCMO|28-11-2026": {
    "club": "RTCMO",
