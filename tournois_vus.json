@@ -14,7 +14,7 @@
    "club": "ATC",
    "debut": "09-01-2027",
    "fin": "18-01-2027",
-   "inscr_avant": "23-12-2026",
+   "inscr_avant": "04-01-2027",
    "nom": "TOURNOI ATC GRADE 4",
    "ville": "AGADIR"
   },
@@ -185,6 +185,14 @@
    "inscr_avant": "23-11-2026",
    "nom": "TOURNOI RTCMO 10-12 ANS",
    "ville": "MOHAMMEDIA"
+  },
+  "TOURNOI TCF GRADE 2|TCF|23-01-2027": {
+   "club": "TCF",
+   "debut": "23-01-2027",
+   "fin": "07-02-2027",
+   "inscr_avant": "18-01-2027",
+   "nom": "TOURNOI TCF GRADE 2",
+   "ville": "FES"
   },
   "TOURNOI TCM 10-12 ANS|TCM|14-11-2026": {
    "club": "TCM",
