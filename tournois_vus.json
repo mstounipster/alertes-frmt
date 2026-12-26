@@ -2,6 +2,14 @@
  "derniere_lecture_ok": "2026-12-26",
  "echecs": 0,
  "tournois": {
+  "TOURNOI ASTL GRADE 4|ASTL|01-01-2027": {
+   "club": "ASTL",
+   "debut": "01-01-2027",
+   "fin": "03-01-2027",
+   "inscr_avant": "25-12-2026",
+   "nom": "TOURNOI ASTL GRADE 4",
+   "ville": "LAAYOUNE"
+  },
   "TOURNOI ASTL GRADE 4|ASTL|30-12-2026": {
    "club": "ASTL",
    "debut": "30-12-2026",
